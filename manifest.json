@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.2",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.2/TigerKnightLauncher.exe",
-  "sha256": "0a2bc8c9ded9b6f036bb6a89834127cda6f7d70873ae7f89cbba615aee1172b6",
-  "notes": "\"Update now\" button on the Version page; clearer Discord and Development progress links."
+  "version": "0.2.3",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.3/TigerKnightLauncher.exe",
+  "sha256": "954d31aa2e7246ca285ef48414264a5eaaeb3de44aa88949f0d894b716f0e835",
+  "notes": "The DirectX 11 setting now really starts the game in DirectX 11; turning it off or Restore goes back to DirectX 9."
  },
  "servers": [
   {
