@@ -1,0 +1,33 @@
+{
+ "launcher": {
+  "version": "0.2.0",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.0/TigerKnightLauncher.exe",
+  "sha256": "e15e3f9c74bfb8e14b65262486cdb7d5bdf3fc96a25e5b1ee3ac1b6324bc1fa3",
+  "notes": "Updates itself from now on; playtests and known issues come from the server list."
+ },
+ "servers": [
+  {
+   "name": "LAN test",
+   "ip": "192.168.68.61"
+  }
+ ],
+ "banner": {
+  "tag": "Playtest",
+  "title": "Community playtests — Command Mode",
+  "text": "6 vs 6 with bots filling the empty slots. Bring your best formation.",
+  "when": "Next playtest: to be announced on Discord"
+ },
+ "playtests": [
+  {
+   "title": "LAN test — Command Mode",
+   "text": "Done 7 Dec · 1 player vs bots · a whole battle without problems",
+   "next": false
+  }
+ ],
+ "known_issues": [
+  "If the game crashes you can't rejoin that battle.",
+  "Only Command Mode works.",
+  "The server runs one battle at a time.",
+  "Every player gets the same character for now."
+ ]
+}
