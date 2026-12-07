@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.1",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.1/TigerKnightLauncher.exe",
-  "sha256": "e5a52628e93cad2b1945fc96185c8cc9b90ec2c5724ec2b19b15ee8777ac01d2",
-  "notes": "Servers can now be given by name (DNS) as well as by IP."
+  "version": "0.2.2",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.2/TigerKnightLauncher.exe",
+  "sha256": "0a2bc8c9ded9b6f036bb6a89834127cda6f7d70873ae7f89cbba615aee1172b6",
+  "notes": "\"Update now\" button on the Version page; clearer Discord and Development progress links."
  },
  "servers": [
   {
