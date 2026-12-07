@@ -7,8 +7,8 @@
  },
  "servers": [
   {
-   "name": "LAN test",
-   "ip": "192.168.68.61"
+   "name": "Europe",
+   "ip": "tigerknight-revival.duckdns.org"
   }
  ],
  "banner": {
