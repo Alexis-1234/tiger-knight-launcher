@@ -27,7 +27,6 @@
  "known_issues": [
   "If the game crashes you can't rejoin that battle.",
   "Only Command Mode works.",
-  "The server runs one battle at a time.",
   "Every player gets the same character for now."
  ]
 }
