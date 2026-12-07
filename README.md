@@ -28,4 +28,4 @@ It updates itself: it checks this page when it starts and every 10 minutes.
 ## Community
 
 - Discord: https://discord.gg/vFjym3e — playtests and bug reports
-- Progress board: https://trello.com/b/6vR5Vnn3/tiger-knight-community-server-progress
+- Development progress (what's done and what's next, on Trello): https://trello.com/b/6vR5Vnn3/tiger-knight-community-server-progress
