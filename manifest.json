@@ -1,8 +1,8 @@
 {
  "launcher": {
-  "version": "0.2.4",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.4/TigerKnightLauncher.exe",
-  "sha256": "704a982522531a3f7652f5f2ddd8e920af6fca6f53cf2ca9f2ba0bdc9db7ec56",
+  "version": "0.2.5",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.5/TigerKnightLauncher.exe",
+  "sha256": "ce66f3e6c7ea5566d9511c3d189f6daf80f7481ef45b61263592ded0782810be",
   "notes": "Shows how many players are online and how many matches are being played on each server. New logo."
  },
  "servers": [
