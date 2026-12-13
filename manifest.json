@@ -19,6 +19,21 @@
  },
  "playtests": [
   {
+   "title": "Launcher 0.2.10",
+   "date": "2026-12-13",
+   "text": "Turning off “Fill the screen” no longer changes the display mode you chose in the game."
+  },
+  {
+   "title": "Launcher 0.2.9",
+   "date": "2026-12-13",
+   "text": "New “Fill the screen” setting: the battle opens in a borderless window as big as your screen. Between playtests the server shows as offline with the date of the next one, and Windows notifies you when a playtest starts."
+  },
+  {
+   "title": "Launcher 0.2.8",
+   "date": "2026-12-13",
+   "text": "Hover the “i” next to the version to see the known issues of this version; click it for details."
+  },
+  {
    "title": "Launcher 0.2.7",
    "date": "2026-12-13",
    "text": "New “Report a bug” page: your report goes straight to the server with your game logs."
