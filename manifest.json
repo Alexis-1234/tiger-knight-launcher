@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.5",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.5/TigerKnightLauncher.exe",
-  "sha256": "ce66f3e6c7ea5566d9511c3d189f6daf80f7481ef45b61263592ded0782810be",
-  "notes": "Shows how many players are online and how many matches are being played on each server. New logo. The Play button is no longer cut off at the bottom of the window."
+  "version": "0.2.6",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.6/TigerKnightLauncher.exe",
+  "sha256": "fdedc506c218b1bb6d748214aeecda15b3d44f534ea0fcf4ed2269ce95483d28",
+  "notes": "Playtests and news show in your own time zone, with a countdown and a live badge while a playtest is on. Links to Discord events."
  },
  "servers": [
   {
@@ -18,6 +18,11 @@
   "when": "Next playtest: to be announced on Discord"
  },
  "playtests": [
+  {
+   "title": "Launcher 0.2.6",
+   "date": "2026-12-13",
+   "text": "Playtest dates now show in your own time zone, with a countdown."
+  },
   {
    "title": "LAN test — Command Mode",
    "text": "Done 7 Dec · 1 player vs bots · a whole battle without problems",
