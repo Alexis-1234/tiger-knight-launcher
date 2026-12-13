@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.6",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.6/TigerKnightLauncher.exe",
-  "sha256": "fdedc506c218b1bb6d748214aeecda15b3d44f534ea0fcf4ed2269ce95483d28",
-  "notes": "Playtests and news show in your own time zone, with a countdown and a live badge while a playtest is on. Links to Discord events."
+  "version": "0.2.7",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.7/TigerKnightLauncher.exe",
+  "sha256": "0a4feea7999f0aea2cabbc3a7ad6929a69c09ff75fa886860349079fd5f0fea9",
+  "notes": "Report a bug from the launcher: tell us what happened and it reaches the server with your game logs, so we can find your match."
  },
  "servers": [
   {
@@ -18,6 +18,11 @@
   "when": "Next playtest: to be announced on Discord"
  },
  "playtests": [
+  {
+   "title": "Launcher 0.2.7",
+   "date": "2026-12-13",
+   "text": "New “Report a bug” page: your report goes straight to the server with your game logs."
+  },
   {
    "title": "Launcher 0.2.6",
    "date": "2026-12-13",
