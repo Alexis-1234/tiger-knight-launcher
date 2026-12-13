@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.7",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.7/TigerKnightLauncher.exe",
-  "sha256": "0a4feea7999f0aea2cabbc3a7ad6929a69c09ff75fa886860349079fd5f0fea9",
-  "notes": "Report a bug from the launcher: tell us what happened and it reaches the server with your game logs, so we can find your match."
+  "version": "0.2.8",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.8/TigerKnightLauncher.exe",
+  "sha256": "e3144c61116fafac3e3349257c4509af6b787e322bfa1a4b3b6eda3a9a1104f3",
+  "notes": "Hover the (i) next to the version to see the known issues. Updated list of known issues."
  },
  "servers": [
   {
@@ -35,8 +35,10 @@
   }
  ],
  "known_issues": [
-  "If the game crashes you can't rejoin that battle.",
-  "Only Command Mode works.",
-  "Every player gets the same character for now."
+  "Only Command Mode works: the other modes start a Command battle against bots.",
+  "New characters all start with the same level, money and gear for now.",
+  "Friends, teams, legions and private chat aren't available yet.",
+  "The chat filter sometimes hides normal words with ***.",
+  "In PvP rooms you may not see when the other side is ready."
  ]
 }
