@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.9",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.9/TigerKnightLauncher.exe",
-  "sha256": "bb6c6c9e015b8996d20c7407384a2fbfe825f8ace6105f6535a4620d6e0cae5c",
-  "notes": "The battle now opens filling your screen (Settings → Fill the screen). When the server is off, the launcher shows the next playtest instead of an error, and Windows tells you when a playtest starts. Custom server accepts DNS names and saves when you leave the box. Version history link in Version."
+  "version": "0.2.10",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.10/TigerKnightLauncher.exe",
+  "sha256": "c99a1ecb2b6502ee1c962b30578fc28f7e7e53fb860a7538791607eb497f1d8a",
+  "notes": "Ready check now shows the matches of each game mode and how many players are searching for each. Turning off Fill the screen no longer changes a borderless window you chose in the game."
  },
  "servers": [
   {
