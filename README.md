@@ -9,9 +9,15 @@ that already had it can download it.
 
 Get `TigerKnightLauncher.exe` from the latest release: **[Releases](../../releases/latest)**.
 
-The launcher isn't signed yet, so Windows warns about it:
-- **Your browser** may block the download: open the download list, choose **Keep**, then **Keep anyway**.
+The launcher isn't signed yet, so Windows warns about it the first time:
+- **Your browser** may say the file "isn't commonly downloaded" and block it: open the download list, choose **Keep**
+  (in Edge: **⋯ → Keep → Show more → Keep anyway**).
 - **Windows** shows "Windows protected your PC": choose **More info**, then **Run anyway**.
+
+Why: Windows trusts programs signed with a paid certificate, and warns about new unsigned ones. Windows Defender
+doesn't block it. Updates come through the launcher itself and don't show these warnings again.
+To check your download, compare its SHA-256 with the `sha256` in [manifest.json](manifest.json):
+`certutil -hashfile TigerKnightLauncher.exe SHA256` in a command prompt.
 
 ## What it does
 
