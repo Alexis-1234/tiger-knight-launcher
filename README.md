@@ -24,9 +24,9 @@ To check your download, compare its SHA-256 with the `sha256` in [manifest.json]
 One button does everything:
 1. Opens Steam and installs Tiger Knight if it's missing.
 2. Points the game's server list to the community server, and applies the fixes you turn on in Settings.
-3. Starts the game.
+3. Starts the game. Between playtests the server is closed: the button shows when it opens.
 
-It changes only a few files of your install, and keeps a backup of each one. **Settings → Restore** puts the
+It changes only a few files of your install, and keeps a backup of each one. **Settings → Advanced → Restore** puts the
 originals back. Steam's "Verify integrity of game files" does the same. No game files are distributed here.
 
 It updates itself: it checks this page when it starts and every 10 minutes.
