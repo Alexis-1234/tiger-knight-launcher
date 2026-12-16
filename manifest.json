@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.12",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.12/TigerKnightLauncher.exe",
-  "sha256": "0cc67616aba491bd59da17d8795938a0efa50271b75fab223e59ee3568d84a8b",
-  "notes": "What's new under Updates shows the last 3 versions; older ones are one click away."
+  "version": "0.2.13",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.13/TigerKnightLauncher.exe",
+  "sha256": "b9e917a7edd59c67ea0c4f40237d477f04fd3032da8dfd6df289c2854a423870",
+  "notes": "When a playtest is announced, Play stays locked until it starts."
  },
  "servers": [
   {
@@ -18,6 +18,11 @@
   "when": "Next playtest: to be announced on Discord"
  },
  "playtests": [
+  {
+   "title": "Launcher 0.2.13",
+   "date": "2026-12-16",
+   "text": "When a playtest is announced, Play stays locked until it starts, with a countdown on the button, and opens by itself when it begins."
+  },
   {
    "title": "Launcher 0.2.12",
    "date": "2026-12-16",
