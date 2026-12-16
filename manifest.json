@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.10",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.10/TigerKnightLauncher.exe",
-  "sha256": "c99a1ecb2b6502ee1c962b30578fc28f7e7e53fb860a7538791607eb497f1d8a",
-  "notes": "Ready check now shows the matches of each game mode and how many players are searching for each. Turning off Fill the screen no longer changes a borderless window you chose in the game."
+  "version": "0.2.11",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.11/TigerKnightLauncher.exe",
+  "sha256": "075532935b4f191985d7896a90dfd3ea898fe254ebd46d4299bf4210df2d1b26",
+  "notes": "New look: numbered steps, the Play button always at the bottom, and Play locked while the server is closed between playtests."
  },
  "servers": [
   {
@@ -18,6 +18,11 @@
   "when": "Next playtest: to be announced on Discord"
  },
  "playtests": [
+  {
+   "title": "Launcher 0.2.11",
+   "date": "2026-12-16",
+   "text": "New look: numbered steps tell you what to do next, and the big button stays at the bottom of every page. Between playtests the button shows when the server opens instead of starting a game that can't log in. What's new and the known issues are now under Updates; Custom server and Restore are under Settings → Advanced."
+  },
   {
    "title": "Launcher 0.2.10",
    "date": "2026-12-13",
