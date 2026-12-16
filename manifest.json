@@ -19,6 +19,12 @@
  },
  "playtests": [
   {
+   "title": "Launcher test — not a real playtest",
+   "text": "A 30-minute check of the countdown, the Windows notification and Play unlocking. The real playtest date comes this weekend on Discord.",
+   "start": "2026-12-16T23:30+01:00",
+   "hours": 0.5
+  },
+  {
    "title": "Launcher 0.2.13",
    "date": "2026-12-16",
    "text": "When a playtest is announced, Play stays locked until it starts, with a countdown on the button, and opens by itself when it begins."
