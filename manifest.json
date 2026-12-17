@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.13",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.13/TigerKnightLauncher.exe",
-  "sha256": "b9e917a7edd59c67ea0c4f40237d477f04fd3032da8dfd6df289c2854a423870",
-  "notes": "When a playtest is announced, Play stays locked until it starts."
+  "version": "0.2.14",
+  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.14/TigerKnightLauncher.exe",
+  "sha256": "534b4f54ae02bde8d9643c337c27b98e1e196388c284d60d6d9b51ab5bb8eaea",
+  "notes": "While you wait for a playtest, the status shows when Play opens instead of “Ready to play”."
  },
  "servers": [
   {
@@ -19,10 +19,9 @@
  },
  "playtests": [
   {
-   "title": "Launcher test — not a real playtest",
-   "text": "A 30-minute check of the countdown, the Windows notification and Play unlocking. The real playtest date comes this weekend on Discord.",
-   "start": "2026-12-17T14:00+01:00",
-   "hours": 0.5
+   "title": "Launcher 0.2.14",
+   "date": "2026-12-17",
+   "text": "While you wait for a playtest to start, the status no longer says “Ready to play”: it shows the server online and that Play opens when the playtest starts."
   },
   {
    "title": "Launcher 0.2.13",
