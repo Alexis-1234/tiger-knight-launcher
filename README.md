@@ -2,21 +2,39 @@
 
 Unofficial fan project to play **Tiger Knight** (Steam) again on community servers. Not affiliated with NetDragon.
 
-You need Tiger Knight in your Steam library. The game was removed from the Steam store in 2021, so only accounts
-that already had it can download it.
+You need Tiger Knight in your Steam library. The game was removed from the Steam store in 2021, but if you ever
+played it, it's still in your library, even uninstalled. Accounts that never had it can't download it anymore.
 
-## Download
+## How to play
 
-Get `TigerKnightLauncher.exe` from the latest release: **[Releases](../../releases/latest)**.
+You don't need a GitHub account, and there's nothing else on this page to download.
 
-The launcher isn't signed yet, so Windows warns about it the first time:
-- **Your browser** may say the file "isn't commonly downloaded" and block it: open the download list, choose **Keep**
-  (in Edge: **⋯ → Keep → Show more → Keep anyway**).
-- **Windows** shows "Windows protected your PC": choose **More info**, then **Run anyway**.
+1. **Download the launcher:**
+   **[⬇ TigerKnightLauncher.exe](https://github.com/Alexis-1234/tiger-knight-launcher/releases/latest/download/TigerKnightLauncher.exe)**
+   (always the latest version). It's a single file: no installation.
+2. **Open it.** It isn't signed yet, so Windows warns about it the first time:
+   - **Your browser** may say the file "isn't commonly downloaded": open the download list and choose **Keep**
+     (in Edge: **⋯ → Keep → Show more → Keep anyway**).
+   - **Windows** shows "Windows protected your PC": choose **More info**, then **Run anyway**.
+3. **Press PLAY.** Your Steam account is your game account: no registration.
 
-Why: Windows trusts programs signed with a paid certificate, and warns about new unsigned ones. Windows Defender
-doesn't block it. Updates come through the launcher itself and don't show these warnings again.
-To check your download, compare its SHA-256 with the `sha256` in [manifest.json](manifest.json):
+You only download it once: the launcher updates itself, without these warnings.
+
+## Found a bug?
+
+That's what the playtest is for: anything that doesn't work the way you remember.
+
+- **In the launcher: Report a bug.** Write what you were doing just before and what went wrong (e.g. "my hero
+  stopped attacking after I pressed F5"). It sends your Steam ID and your last battle with it, so we can see what
+  happened. It works while the server is open.
+- **Or on Discord:** https://discord.gg/vFjym3e — screenshots and videos help a lot.
+
+One bug per report, please.
+
+## Is it safe?
+
+Windows trusts programs signed with a paid certificate, and warns about new unsigned ones. Windows Defender
+doesn't block it. To check your download, compare its SHA-256 with the `sha256` in [manifest.json](manifest.json):
 `certutil -hashfile TigerKnightLauncher.exe SHA256` in a command prompt.
 
 ## What it does
