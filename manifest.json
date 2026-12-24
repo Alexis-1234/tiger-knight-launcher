@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "0.2.14",
-  "url": "https://github.com/Alexis-1234/tiger-knight-launcher/releases/download/v0.2.14/TigerKnightLauncher.exe",
-  "sha256": "534b4f54ae02bde8d9643c337c27b98e1e196388c284d60d6d9b51ab5bb8eaea",
-  "notes": "While you wait for a playtest, the status shows when Play opens instead of “Ready to play”."
+  "version": "0.2.23",
+  "url": "https://gitlab.com/api/v4/projects/tiger-knight-revival%2Ftiger-knight-launcher/packages/generic/launcher/0.2.23/TigerKnightLauncher.exe",
+  "sha256": "bce69effb17d199cd74e4ad481120cea8460433704cfc5045b1915076ed61125",
+  "notes": "“No sunlight” is now the last performance option, and its text warns you that the picture turns pale."
  },
  "servers": [
   {
@@ -18,6 +18,57 @@
   "when": "Next playtest: to be announced on Discord"
  },
  "playtests": [
+  {
+   "title": "Launcher 0.2.23",
+   "date": "2026-12-24",
+   "text": "“No sunlight” is now the last performance option, and its text warns you that the picture turns pale. To keep the sun, use “No shadows”, “No air distortion” and “No FPS smoothing” instead."
+  },
+  {
+   "title": "Launcher 0.2.22",
+   "date": "2026-12-24",
+   "text": "The playtest now stays open all Sunday, and the launcher shows the day it ends. Also fixed: when a warning was on screen, the steps below it didn't fit."
+  },
+  {
+   "title": "Launcher 0.2.21",
+   "date": "2026-12-24",
+   "text": "If Tiger Knight was installed with a different Steam account than the one you're signed in with, the launcher now tells you before you press PLAY. If Steam says “No licenses”, log in to Steam with the account you played with: no need to reinstall."
+  },
+  {
+   "title": "Launcher 0.2.20",
+   "date": "2026-12-24",
+   "text": "If Steam says “No licenses” when you press INSTALL, the launcher now tells you what to check: that you're signed in to Steam with the account you played Tiger Knight with. The game left the Steam store in 2021, so only accounts that already have it can download it."
+  },
+  {
+   "title": "Launcher 0.2.19",
+   "date": "2026-12-24",
+   "text": "Fixed: in Turkey, Serbia, Slovenia, Belarus, Georgia and some other countries, the game's login screen asked for an account and password and didn't work. If that happened to you, update the launcher and press PLAY. You never need to type a password: the game uses your Steam account."
+  },
+  {
+   "title": "Launcher 0.2.18",
+   "date": "2026-12-22",
+   "text": "Settings has a new Performance section with two options for more FPS in big battles: “No shadows” and “No FPS smoothing”. Both are off by default. On our test PC, a big battle went from 55 to 84 FPS with both on; yours may differ."
+  },
+  {
+   "title": "Launcher 0.2.17",
+   "date": "2026-12-21",
+   "text": "“Report a bug” now also attaches engine.log, where Tiger Knight writes its graphics errors. If something looks wrong on screen (garbled letters, missing images), report it before playing again: that file only keeps one session."
+  },
+  {
+   "title": "Launcher 0.2.16",
+   "date": "2026-12-21",
+   "text": "If the launcher can't download the server list (no access to GitLab, for example), it still shows the Europe server and you can play."
+  },
+  {
+   "title": "Community playtest — Command Mode",
+   "start": "2026-12-26T21:00Z",
+   "hours": 26,
+   "text": "Open until Sunday night (Central European Time). Up to 6 vs 6, with AI commanders filling the empty slots. Search Command Mode at the same time as your friends to play together."
+  },
+  {
+   "title": "Launcher 0.2.15",
+   "date": "2026-12-19",
+   "text": "If you press Play and the game doesn't open within 30 seconds, the launcher tells you why: the Steam account you're signed in with doesn't own Tiger Knight (Steam shows “No licenses”), even if another account installed it on this PC. The launcher now lives on GitLab: download it and get updates from there."
+  },
   {
    "title": "Launcher 0.2.14",
    "date": "2026-12-17",
