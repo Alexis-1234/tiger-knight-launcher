@@ -7,10 +7,10 @@ played it, it's still in your library, even uninstalled. Accounts that never had
 
 ## How to play
 
-You don't need a GitHub account, and there's nothing else on this page to download.
+You don't need a GitLab account, and there's nothing else on this page to download.
 
 1. **Download the launcher:**
-   **[⬇ TigerKnightLauncher.exe](https://github.com/Alexis-1234/tiger-knight-launcher/releases/latest/download/TigerKnightLauncher.exe)**
+   **[⬇ TigerKnightLauncher.exe](https://gitlab.com/tiger-knight-revival/tiger-knight-launcher/-/releases/permalink/latest/downloads/TigerKnightLauncher.exe)**
    (always the latest version). It's a single file: no installation.
 2. **Open it.** It isn't signed yet, so Windows warns about it the first time:
    - **Your browser** may say the file "isn't commonly downloaded": open the download list and choose **Keep**
@@ -44,7 +44,7 @@ One button does everything:
 2. Points the game's server list to the community server, and applies the fixes you turn on in Settings.
 3. Starts the game. Between playtests the server is closed: the button shows when it opens.
 
-It changes only a few files of your install, and keeps a backup of each one. **Settings → Advanced → Restore** puts the
+It changes only a few files of your install, and can undo every change. **Settings → Advanced → Restore** puts the
 originals back. Steam's "Verify integrity of game files" does the same. No game files are distributed here.
 
 It updates itself: it checks this page when it starts and every 10 minutes.
